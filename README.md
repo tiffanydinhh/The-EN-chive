@@ -16,7 +16,7 @@ This project was developed to strengthen my front-end development skills, as it 
 * Animations: Hover animations using CSS transitions
 
 ## Tech Stack
-**Frontend:** React, JSX, CSS, Vite \
+**Frontend:** React.js + Vite, JSX, CSS \
 **Fonts:** PixelifySans, MartianMono, ReemKufiInk \
 **Version Control:** Github \
 **Project Management:** Figma (design reference)
